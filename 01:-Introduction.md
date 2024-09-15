@@ -24,7 +24,7 @@ In Grammatical Evolution (GE), which is a form of EA, a grammar is responsible f
 ### Packages and significant files
 PKevo is structured into several packages, with `grammatical_evolution` and `chemistry` being the two main packages, responsible for running the GE algorithm and providing the necessary chemistry (reactions and molecules) for polyketide generation. The `config` package contains scripts and modules needed for setting up and monitoring the environment for running simulations successfully. Of special interest to you will be `/pkevo/config/pkevo_config.py`, which is where you can set various parameters for fine-tuning and altering the behaviour of PKevo.
 
-`pkevo.py` (located under `/pkevo`) serves as the entry point to start the application via the CLI. You can provide optional arguments when executing this file. For a full list of options see [Chapter 3 - Running PKevo](03---Execution).
+`pkevo.py` (located under `/pkevo`) serves as the entry point to start the application via the CLI. You can provide optional arguments when executing this file. For a full list of options see [Chapter 3 - Running PKevo](03:-Execution).
 
 The results of your simulations will be stored (unless explicitly deactivated by the user) under the `/simulation_results` folder.
 
