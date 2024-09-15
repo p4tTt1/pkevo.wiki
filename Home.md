@@ -4,19 +4,9 @@ Solving the Polyketide Design problem using Grammatical Evolution. A Master thes
 
 ![PKevo workflow drawio](https://github.com/user-attachments/assets/fd7bc100-0415-4be7-b538-30777ae4bd11)
 
+PKevo utilizes an evolutionary algorithm (Grammatical Evolution) to generate polyketide synthases. These are responsible for synthesizing polyketides, which is done through chemical modelling using the tool [MØD](https://github.com/jakobandersen/mod). The constructed polyketide molecules are then evaluated through virtual screening, in which they are docked to a pharmacophore and scored based on the binding capabilities. With these scores the next round of PKS generation is influenced and the whole process is repeated several times, leading to better and better results over time.
 
 
-## Table of Content
-1. [About PKevo](Introduction)
-2. [Installation](Installation)
-3. [Running PKevo](Execution)
-4. [Settings and Parameters](Settings)
-5. [Extending PKevo](Extending-PKevo) 
-   1. [Extending GE](Extending-GE) 
-   2. [Extending Chemistry](Extending-Chemistry)
-6. [Maintaining PKevo](Maintaining-PKevo)
-7. [FAQ](FAQ)
-8. [Roadmap](Roadmap)
 
 
-Last updated on 10.10.2023
+Last updated on 15.9.2024
