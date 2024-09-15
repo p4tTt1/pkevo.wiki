@@ -1,6 +1,10 @@
 ## PKevo - Polyketide Evolution
 
-Solving the Polyketide Design problem using Grammatical Evolution. A Master thesis project by Patrick Kaleta, based on previous work done by Robert Haas. Supervised by Prof. Christoph Flamm.
+Solving the Polyketide Design problem using Grammatical Evolution. A Master thesis project by Patrick Kaleta, based on previous work done by **Robert Haas**. Supervised by **Prof. Christoph Flamm**.
+
+![PKevo workflow drawio](https://github.com/user-attachments/assets/fd7bc100-0415-4be7-b538-30777ae4bd11)
+
+
 
 ## Table of Content
 1. [About PKevo](Introduction)
